@@ -8,7 +8,7 @@
   "dependencies": {
     "@stoprocent/noble": "^2.8.0",
     "base-client": "file:../base-client",
-    "cron": "^4.4.2",
+    "cron": "^5.0.0",
     "logger": "file:../../logger"
   },
   "volta": {
