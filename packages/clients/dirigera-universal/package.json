@@ -7,7 +7,7 @@
   },
   "dependencies": {
     "base-client": "file:../base-client",
-    "cron": "^4.4.2",
+    "cron": "^5.0.0",
     "dirigera": "^2.1.0",
     "logger": "file:../../logger",
     "zod": "^4.6.7"

@@ -8,7 +8,7 @@
   "dependencies": {
     "base-client": "file:../base-client",
     "bme280-sensor": "^0.1.8",
-    "cron": "^4.4.2",
+    "cron": "^5.0.0",
     "logger": "file:../../logger"
   },
   "volta": {
